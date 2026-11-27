@@ -6,7 +6,7 @@
 ## 🚀 About Me
 Backend developer focused on building scalable Web APIs with ASP.NET Core and the .NET ecosystem.
 
-Law graduate who taught himself software development - I build real, end-to-end systems and care about writing clean, maintainable, production-ready code using modern backend practices.
+Law graduate turned backend developer - I build end-to-end systems and care about writing clean, maintainable, production-ready code using modern backend practices.
 
 ---
 
